@@ -37,7 +37,9 @@ O objetivo foi praticar o uso de SQL e Power BI em uma análise relacionada a ro
 
 ## Principais observações
 
-Esta seção será preenchida após revisar os resultados do dashboard. Incluirei aqui de duas a três conclusões que os dados realmente sustentam, sem estimar ou inventar valores.
+- A empresa fictícia possui **R$ 87.694,12 em contas a receber em aberto** e **R$ 7.294,40 em contas a pagar em aberto**. Esses valores representam os saldos identificados como pendentes na base analisada.
+- Do total a receber, **R$ 71.439,62 estão vencidos**, distribuídos em **19 títulos vencidos**. Esse montante merece atenção no acompanhamento de cobranças e na gestão do fluxo de caixa.
+- Foram identificados **8 títulos vencidos a pagar**. O dashboard também apresenta **18,74% de inadimplência**, conforme a métrica definida no projeto.
 
 ## Arquivos
 
