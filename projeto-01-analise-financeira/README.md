@@ -33,8 +33,6 @@ O objetivo foi praticar o uso de SQL e Power BI em uma análise relacionada a ro
 
 ## Dashboard
 
-A imagem do dashboard será adicionada aqui.
-
 ![Visão geral do dashboard financeiro](images/dashboard-visao-geral.png)
 
 ## Principais observações
