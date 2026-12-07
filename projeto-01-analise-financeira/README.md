@@ -41,7 +41,7 @@ Esta seção será preenchida após revisar os resultados do dashboard. Incluire
 
 ## Arquivos
 
-- `Dashboard.pbix` — arquivo do relatório Power BI.
+- `Dashboard-visao.pbix` — arquivo do relatório Power BI.
 - `images/` — capturas de tela do dashboard, quando adicionadas.
 
 ## Observação
