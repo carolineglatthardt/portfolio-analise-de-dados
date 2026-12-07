@@ -45,9 +45,17 @@ O objetivo foi praticar o uso de SQL e Power BI em uma análise relacionada a ro
 
 Para priorizar o acompanhamento dos clientes, defini uma pontuação baseada em três critérios: valor vencido, percentual de inadimplência e tempo de atraso. Para cada critério atendido, o cliente recebia 1 ponto, totalizando uma pontuação de 0 a 3.
 
-Com base na pontuação, classifiquei os clientes em três níveis de risco: baixo, médio e alto. Essa classificação permite destacar os clientes que podem exigir maior atenção nas ações de cobrança.
+Para cada cliente, o percentual de inadimplência foi calculado dividindo o valor vencido em aberto pelo valor original total das contas a receber daquele cliente.
 
-A classificação é uma regra criada para este projeto de estudo e utiliza dados fictícios.
+A pontuação foi definida da seguinte forma:
+
+- 1 ponto se o valor vencido do cliente for superior a R$ 10.000;
+- 1 ponto se o percentual de inadimplência do cliente for superior a 20%;
+- 1 ponto se o maior atraso do cliente for superior a 90 dias.
+
+A classificação final considera 0 pontos como risco baixo, 1 ponto como risco médio e 2 ou 3 pontos como risco alto. Essa classificação permite destacar clientes que podem exigir maior atenção nas ações de cobrança.
+
+A data de corte usada para identificar títulos vencidos foi 31/10/2026. A regra foi criada para este projeto de estudo, que utiliza dados fictícios.
 
 ## Arquivos
 
