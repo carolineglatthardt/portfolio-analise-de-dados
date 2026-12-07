@@ -53,6 +53,7 @@ A classificação é uma regra criada para este projeto de estudo e utiliza dado
 
 - `Dashboard-visao.pbix` — arquivo do relatório Power BI.
 - `images/` — capturas de tela do dashboard, quando adicionadas.
+- [`sql/consultas.sql`](sql/consultas.sql)
 
 ## Observação
 
