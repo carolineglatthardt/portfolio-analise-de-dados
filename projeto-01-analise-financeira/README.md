@@ -41,6 +41,14 @@ O objetivo foi praticar o uso de SQL e Power BI em uma análise relacionada a ro
 - Do total a receber, **R$ 71.439,62 estão vencidos**, distribuídos em **19 títulos vencidos**. Esse montante merece atenção no acompanhamento de cobranças e na gestão do fluxo de caixa.
 - Foram identificados **8 títulos vencidos a pagar**. O dashboard também apresenta **18,74% de inadimplência**, conforme a métrica definida no projeto.
 
+## Metodologia de classificação de risco
+
+Para priorizar o acompanhamento dos clientes, defini uma pontuação baseada em três critérios: valor vencido, percentual de inadimplência e tempo de atraso. Para cada critério atendido, o cliente recebia 1 ponto, totalizando uma pontuação de 0 a 3.
+
+Com base na pontuação, classifiquei os clientes em três níveis de risco: baixo, médio e alto. Essa classificação permite destacar os clientes que podem exigir maior atenção nas ações de cobrança.
+
+A classificação é uma regra criada para este projeto de estudo e utiliza dados fictícios.
+
 ## Arquivos
 
 - `Dashboard-visao.pbix` — arquivo do relatório Power BI.
