@@ -60,7 +60,7 @@ A data de corte usada para identificar títulos vencidos foi 31/10/2026. A regra
 ## Arquivos
 
 - `Dashboard-visao.pbix` — arquivo do relatório Power BI.
-- `images/` — capturas de tela do dashboard, quando adicionadas.
+- `images/dashboard-visao-geral.png` — captura do dashboard.
 - [`consultas.sql`](consultas.sql) — consultas SQL utilizadas no projeto.
 
 ## Observação
